@@ -1,0 +1,21 @@
+{
+  "name": "solana",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node --watch index.js",
+    "dev2": "node --watch index2.js",
+    "start": "node  index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@solana-program/token": "^0.12.0",
+    "@solana/kit": "^6.5.0",
+    "dotenv": "^17.3.1"
+  }
+}
